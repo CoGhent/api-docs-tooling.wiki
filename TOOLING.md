@@ -61,7 +61,8 @@ actor-init-ldes-client --pollinInterval 5000 --mimeType application/ld+json --co
 
 # find images using the IIIF manifest API. 
 
-images of published objects can be directly retrieved from the IIIF manifests. To find the right manifest we can reconstruct it via the following syntax; 
+Technical metadata (licences, dimensions, authors, ...) are published in a IIIF manifest. The manifests are made publicly available.  
+Images of published objects can be directly retrieved from the IIIF manifests. To find the right manifest we can reconstruct it via the following syntax; 
 
 ```
 https://api.collectie.gent/iiif/presentation/v2/manifest/{PUBLISHING_INSTITUTION}:{OBJECT_NUMBER}
