@@ -1,7 +1,15 @@
 # Retrieve object from LDES via URL using object number. 
 # init-ldes-actor-client
 
-The init-ldes-actor-client can be used to harvest the published eventstreams via the command line interface (CLI) or can be setup within an application. 
+The actor-init-ldes-client can be used to harvest the published eventstreams via the command line interface (CLI) or can be setup within an application. Full documentation on the actor-init-ldes-client can be found [here](https://github.com/TREEcg/event-stream-client/tree/main/packages/actor-init-ldes-client). 
+
+### setup
+
+to use the actor-init-ldes-client first install the npm package on the location where you want to run the script. To do this copy the commmand line below in the CLI; 
+
+```
+npm install -g @treecg/actor-init-ldes-client
+```
 
 ```
 {   "@context": [
