@@ -42,5 +42,5 @@ link: https://apidg.gent.be/opendata/adlib2eventstream/v1/archiefgent/objecten
 ## Agent list (all 5 institutions)
 
 
-# Storage API 
+# storage API 
 # image API 
