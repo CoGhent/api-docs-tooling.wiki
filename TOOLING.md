@@ -78,7 +78,19 @@ the abbreviations for the institutions are:
 
 ***
 
-# Retrieve object from LDES via URL using object number. 
+# Retrieve object from LDES via URL using object number.
+
+Step 1: open the IIIF manifest of the object number (https://api.collectie.gent/iiif/presentation/v2/manifest/{PUBLISHING_INSTITUTION}:{OBJECT_NUMBER})
+
+Step 2: copy the timestamp under "rendering", "@id"
+https://stad.gent/id/mensgemaaktobject/{PUBLISHING_INSTITUTION}/{PRIREF}/{TIMESTAMP}
+
+Step 3: paste the timestamp in the correct LDES: https://apidg.gent.be/opendata/adlib2eventstream/v1/{PUBLISHING_INSTITUTION}/{LDES}?generatedAtTime={PASTE HERE}
+
+
+
+
+
 # virtuoso (SPARQL Stad Gent)
 # Comunica
 
