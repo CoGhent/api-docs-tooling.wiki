@@ -10,6 +10,12 @@ Event stream containing objects from the collection of Design Museum Gent. [more
 
 link: https://apidg.gent.be/opendata/adlib2eventstream/v1/dmg/objecten
 
+❗not all objects published in this event stream have images that are public available. This due to copyright restrictions and specific licensing with contemporary designers and manufacturers. Nonetheless, the descriptive metadata of the object is made public. Object that don't have an image published will result in the following error when opening the manifest: 
+
+```
+message	"You don't have permission to access this resource"
+```
+
 ## Design Museum Gent (Exhibitions)
 
 Event stream (proof of concept) containing data on exhibitions organised by Design Museum Gent (starting from 2020). Each exhibition record is well documented containing location, dates as well as object numbers of objects from the collection of Design Museum Gent that were on display for the duration of the exhibition. 
