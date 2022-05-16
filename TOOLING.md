@@ -57,9 +57,28 @@ Industriemuseum (objects)
 actor-init-ldes-client --pollinInterval 5000 --mimeType application/ld+json --context FILEPATH_TO_CONTEXT --fromTime "2022-05-00T00:00:00.309Z" --emitMemberOnce false --disablePolling true https://apidg.gent.be/opendata/adlib2eventstream/v1/im/objecten
 ```
 
+***
+
+# find images using the IIIF manifest API. 
+
+images of published objects can be directly retrieved from the IIIF manifests. To find the right manifest we can reconstruct it via the following syntax; 
+
+```
+https://api.collectie.gent/iiif/presentation/v2/manifest/{PUBLISHING_INSTITUTION}:{OBJECT_NUMBER}
+```
+the abbreviations for the institutions are: 
+
+|abbreviation|publishing organisation|
+|---------|----------|
+|dmg|Design Museum Gent|
+|hva|Huis van Alijn|
+|industriemuseum|Industriemuseum|
+|stam|STAM|
+|archiefgent|Archief Gent|
+
+***
 
 # Retrieve object from LDES via URL using object number. 
 
 
 
-# find images using the IIIF manifest API. 
