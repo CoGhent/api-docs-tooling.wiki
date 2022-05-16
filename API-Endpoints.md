@@ -3,6 +3,11 @@
 There are five eventstreams, one for every participating cultural heritage institution. In addition three extra event streams are published: one documenting the agent lists from all five institutions and one documenting the thesaurus (concepts) from all five institutions, and one exposing exhibition data from Design Museum Gent.
 
 ## Design Museum Gent (Objects)
+
+Event stream containing objects from the collection of Design Museum Gent. [more info here (todo:THIJS)]
+
+link: https://apidg.gent.be/opendata/adlib2eventstream/v1/dmg/objecten
+
 ## Design Museum Gent (Exhibitions)
 
 Event stream (proof of concept) containing data on exhibitions organised by Design Museum Gent (starting from 2020). Each exhibition record is well documented containing location, dates as well as object numbers of objects from the collection of Design Museum Gent that were on display for the duration of the exhibition. 
@@ -10,9 +15,28 @@ Event stream (proof of concept) containing data on exhibitions organised by Desi
 link: https://apidg.gent.be/opendata/adlib2eventstream/v1/dmg/tentoonstellingen
 
 ## STAM (Objects)
+
+Event stream containing objects from the collection of STAM (city museum of Ghent). [more info here (todo:CHLOE)]
+
+link: https://apidg.gent.be/opendata/adlib2eventstream/v1/stam/objecten
+
 ## Huis van Alijn (Objects)
+
+Event stream containing objects from the collection of Huis van Alijn. [more info here (todo:FLORE)]
+
+link: https://apidg.gent.be/opendata/adlib2eventstream/v1/hva/objecten
+
 ## Industriemuseum (Objects)
+
+Event stream containing objects from the collection of Industriemuseum. [more info here (todo:SAAR)]
+
+link: https://apidg.gent.be/opendata/adlib2eventstream/v1/industriemuseum/objecten
+
 ## Archief Gent (Objects)
+
+Event stream containing objects from the collection of Archief Gent. [more info here (todo:TINE)]
+
+link: https://apidg.gent.be/opendata/adlib2eventstream/v1/archiefgent/objecten
 
 ## Theseaurus (all 5 institutions)
 ## Agent list (all 5 institutions)
