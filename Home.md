@@ -1,3 +1,3 @@
 # COGHENT: API DOCUMENTATION
 
-documentation on the APIs published and made accessible through the Collections of Ghent UIA project. 
+documentation on the APIs published and made accessible through the Collections of Ghent UIA project. Data published during the project can be directly fetched via the published [Linked Data Event Streams](https://github.com/CoGhent/api-docs/wiki/API-Endpoints#ldes-linked-data-event-stream), via our [IIIF presentation API 2.0](https://github.com/CoGhent/api-docs/wiki/API-Endpoints#image-api) or via SPARQL endpoints (virtuoso or comunica)
