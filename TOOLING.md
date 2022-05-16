@@ -5,11 +5,12 @@ The actor-init-ldes-client can be used to harvest the published eventstreams via
 
 ### setup
 
-to use the actor-init-ldes-client first install the npm package on the location where you want to run the script. To do this copy the commmand line below in the CLI; 
+1. to use the actor-init-ldes-client first install the npm package on the location where you want to run the script. To do this copy the commmand line below in the CLI; 
 
 ```
 npm install -g @treecg/actor-init-ldes-client
 ```
+2. save the context (from the code below) locally. 
 
 ```
 {   "@context": [
