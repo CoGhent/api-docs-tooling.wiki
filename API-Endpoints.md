@@ -46,3 +46,5 @@ link: https://apidg.gent.be/opendata/adlib2eventstream/v1/archiefgent/objecten
 
 # storage API 
 # image API 
+# virtuoso (SPARQL Stad Gent)
+# Comunica
