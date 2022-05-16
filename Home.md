@@ -4,4 +4,4 @@ documentation on the APIs published and made accessible through the Collections 
 
 The CoGhent project is an urban innovation project that aims to investigate how cultural heritage data can be used and reused in a civic context to promote social inclusion and social cohesion. The main objective of CoGhent is to enhance cultural participatory practice. The core of the CoGhent project are the digital data collections of the 5 participating cultural heritage institutions: STAM (Stadsmuseum Gent), Design Museum Gent, Industriemuseum, Huis van Alijn and Archief Gent. 
 
-for more information on the project visit our [website](collections.ghent).
+for more information on the project visit our [website](https://www.collections.gent/).
