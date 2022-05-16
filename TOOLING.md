@@ -80,23 +80,21 @@ the abbreviations for the institutions are:
 
 # Retrieve object from LDES via URL using object number.
 
-There is a workaround to retrieve the page of the event stream on which the latest state of an object is published:
+There is a workaround to retrieve the page of the event stream on which the latest state of an object is published. Precondition for this method to be used is that the object number is known. 
 
-Step 1: open the IIIF manifest of the object from which you want to retrieve the event stream. This can be done via the corresponding object number (https://api.collectie.gent/iiif/presentation/v2/manifest/{PUBLISHING_INSTITUTION}:{OBJECT_NUMBER}) - see method above. 
+**Step 1**: open the IIIF manifest of the object from which you want to retrieve the event stream. This can be done via the corresponding object number (https://api.collectie.gent/iiif/presentation/v2/manifest/{PUBLISHING_INSTITUTION}:{OBJECT_NUMBER}) - see method above. 
 
-Step 2: from within the manifest copy the timestamp under "rendering", "@id"
+**Step 2**: from within the manifest copy the timestamp under "rendering", "@id"
 https://stad.gent/id/mensgemaaktobject/{PUBLISHING_INSTITUTION}/{PRIREF}/{TIMESTAMP}
 
 <img width="1416" alt="Schermafbeelding 2022-05-16 om 16 21 43" src="https://user-images.githubusercontent.com/43210443/168614557-e9ad6a79-6cba-46ae-8162-53f642f22053.png">
 
-Step 3: paste the timestamp in the correct LDES: https://apidg.gent.be/opendata/adlib2eventstream/v1/{PUBLISHING_INSTITUTION}/{LDES}?generatedAtTime= 
+**Step 3**: paste the timestamp in the correct LDES: https://apidg.gent.be/opendata/adlib2eventstream/v1/{PUBLISHING_INSTITUTION}/{LDES}?generatedAtTime= 
  {PASTE HERE}
 
-
-
-
-
+***
 # virtuoso (SPARQL Stad Gent)
+***
 # Comunica
 
 
