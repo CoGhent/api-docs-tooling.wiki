@@ -79,6 +79,8 @@ the abbreviations for the institutions are:
 ***
 
 # Retrieve object from LDES via URL using object number. 
+# virtuoso (SPARQL Stad Gent)
+# Comunica
 
 
 
