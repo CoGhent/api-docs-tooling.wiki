@@ -80,7 +80,9 @@ the abbreviations for the institutions are:
 
 # Retrieve object from LDES via URL using object number.
 
-Step 1: open the IIIF manifest of the object number (https://api.collectie.gent/iiif/presentation/v2/manifest/{PUBLISHING_INSTITUTION}:{OBJECT_NUMBER})
+There is a workaround to retrieve the page of the event stream on which the latest state of an object is published:
+
+Step 1: open the IIIF manifest of the object from which you want to retrieve the event stream. This can be done via the corresponding object number (https://api.collectie.gent/iiif/presentation/v2/manifest/{PUBLISHING_INSTITUTION}:{OBJECT_NUMBER}) - see method above. 
 
 Step 2: copy the timestamp under "rendering", "@id"
 https://stad.gent/id/mensgemaaktobject/{PUBLISHING_INSTITUTION}/{PRIREF}/{TIMESTAMP}
