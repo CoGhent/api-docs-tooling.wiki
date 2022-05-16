@@ -68,13 +68,13 @@ https://api.collectie.gent/iiif/presentation/v2/manifest/{PUBLISHING_INSTITUTION
 ```
 the abbreviations for the institutions are: 
 
-|abbreviation|publishing organisation|
-|---------|----------|
-|dmg|Design Museum Gent|
-|hva|Huis van Alijn|
-|industriemuseum|Industriemuseum|
-|stam|STAM|
-|archiefgent|Archief Gent|
+|abbreviation|publishing organisation|example|
+|---------|----------|-----------|
+|dmg|Design Museum Gent|https://api.collectie.gent/iiif/presentation/v2/manifest/dmg:2677|
+|hva|Huis van Alijn|https://api.collectie.gent/iiif/presentation/v2/manifest/hva:FO-40-00924|
+|industriemuseum|Industriemuseum|https://api.collectie.gent/iiif/presentation/v2/manifest/industriemuseum:V09718|
+|stam|STAM|https://api.collectie.gent/iiif/presentation/v2/manifest/stam:S.1150|
+|archiefgent|Archief Gent|https://api.collectie.gent/iiif/presentation/v2/manifest/|archiefgent:OA_535_232_14_B_TE|
 
 ***
 
