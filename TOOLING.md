@@ -85,7 +85,8 @@ Step 1: open the IIIF manifest of the object number (https://api.collectie.gent/
 Step 2: copy the timestamp under "rendering", "@id"
 https://stad.gent/id/mensgemaaktobject/{PUBLISHING_INSTITUTION}/{PRIREF}/{TIMESTAMP}
 
-Step 3: paste the timestamp in the correct LDES: https://apidg.gent.be/opendata/adlib2eventstream/v1/{PUBLISHING_INSTITUTION}/{LDES}?generatedAtTime={PASTE HERE}
+Step 3: paste the timestamp in the correct LDES: https://apidg.gent.be/opendata/adlib2eventstream/v1/{PUBLISHING_INSTITUTION}/{LDES}?generatedAtTime= 
+ {PASTE HERE}
 
 
 
