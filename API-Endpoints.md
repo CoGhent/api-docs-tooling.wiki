@@ -13,7 +13,7 @@ link: https://apidg.gent.be/opendata/adlib2eventstream/v1/dmg/objecten
 ❗not all objects published in this event stream have images that are public available. This due to copyright restrictions and specific licensing with contemporary designers and manufacturers. Nonetheless, the descriptive metadata of the object is made public. Object that don't have an image published will result in the following error when opening the manifest: 
 
 ```
-message	"You don't have permission to access this resource"
+message:	"You don't have permission to access this resource"
 ```
 
 ## Design Museum Gent (Exhibitions)
