@@ -1,5 +1,4 @@
-# Retrieve object from LDES via URL using object number. 
-# init-ldes-actor-client
+# actor-init-ldes-client
 
 The actor-init-ldes-client can be used to harvest the published eventstreams via the command line interface (CLI) or can be setup within an application. Full documentation on the actor-init-ldes-client can be found [here](https://github.com/TREEcg/event-stream-client/tree/main/packages/actor-init-ldes-client). 
 
@@ -55,6 +54,10 @@ Industriemuseum (objects)
 
 actor-init-ldes-client --pollinInterval 5000 --mimeType application/ld+json --context src/data/context.jsonld --fromTime "2022-05-00T00:00:00.309Z" --emitMemberOnce false --disablePolling true https://apidg.gent.be/opendata/adlib2eventstream/v1/im/objecten
 ```
+
+
+# Retrieve object from LDES via URL using object number. 
+
 
 
 # find images using the IIIF manifest API. 
