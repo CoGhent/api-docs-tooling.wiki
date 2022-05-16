@@ -7,7 +7,7 @@ There are five eventstreams, one for every participating cultural heritage insti
 
 Event stream (proof of concept) containing data on exhibitions organised by Design Museum Gent. Each exhibition record is well documented containing location, dates as well as object numbers of objects from the collection of Design Museum Gent that were on display for the duration of the exhibition. 
 
-link: https://apidg.gent.be/opendata/adlib2eventstream/v1/dmg/tentoonstellingen?generatedAtTime=2022-02-25T16:47:45.887Z
+link: https://apidg.gent.be/opendata/adlib2eventstream/v1/dmg/tentoonstellingen
 
 ## STAM (Objects)
 ## Huis van Alijn (Objects)
