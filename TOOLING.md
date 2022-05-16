@@ -2,27 +2,25 @@
 # init-ldes-actor-client
 
 
-`
-// DESIGN MUSEUM GENT
+`// DESIGN MUSEUM GENT`
 
-actor-init-ldes-client --pollinInterval 5000 --mimeType application/ld+json --context src/data/context.jsonld --fromTime "2022-05-00T00:00:00.309Z" --emitMemberOnce false --disablePolling true https://apidg.gent.be/opendata/adlib2eventstream/v1/dmg/objecten
+`actor-init-ldes-client --pollinInterval 5000 --mimeType application/ld+json --context src/data/context.jsonld --fromTime "2022-05-00T00:00:00.309Z" --emitMemberOnce false --disablePolling true https://apidg.gent.be/opendata/adlib2eventstream/v1/dmg/objecten`
 
-// ARCHIEF GENT
+`// ARCHIEF GENT`
 
-actor-init-ldes-client --pollinInterval 5000 --mimeType application/ld+json --context src/data/context.jsonld --fromTime "2022-05-00T00:00:00.309Z" --emitMemberOnce false --disablePolling true https://apidg.gent.be/opendata/adlib2eventstream/v1/archiefgent/objecten
+`actor-init-ldes-client --pollinInterval 5000 --mimeType application/ld+json --context src/data/context.jsonld --fromTime "2022-05-00T00:00:00.309Z" --emitMemberOnce false --disablePolling true https://apidg.gent.be/opendata/adlib2eventstream/v1/archiefgent/objecten`
 
-// STAM 
+`// STAM `
 
-actor-init-ldes-client --pollinInterval 5000 --mimeType application/ld+json --context src/data/context.jsonld --fromTime "2022-05-00T00:00:00.309Z" --emitMemberOnce false --disablePolling true https://apidg.gent.be/opendata/adlib2eventstream/v1/stam/objecten
+`actor-init-ldes-client --pollinInterval 5000 --mimeType application/ld+json --context src/data/context.jsonld --fromTime "2022-05-00T00:00:00.309Z" --emitMemberOnce false --disablePolling true https://apidg.gent.be/opendata/adlib2eventstream/v1/stam/objecten`
 
-// HUIS VAN ALIJN 
+`// HUIS VAN ALIJN `
 
-actor-init-ldes-client --pollinInterval 5000 --mimeType application/ld+json --context src/data/context.jsonld --fromTime "2022-05-00T00:00:00.309Z" --emitMemberOnce false --disablePolling true https://apidg.gent.be/opendata/adlib2eventstream/v1/hva/objecten
+`actor-init-ldes-client --pollinInterval 5000 --mimeType application/ld+json --context src/data/context.jsonld --fromTime "2022-05-00T00:00:00.309Z" --emitMemberOnce false --disablePolling true https://apidg.gent.be/opendata/adlib2eventstream/v1/hva/objecten`
 
-// INDUSTRIEMUSEUM
+`// INDUSTRIEMUSEUM`
 
-actor-init-ldes-client --pollinInterval 5000 --mimeType application/ld+json --context src/data/context.jsonld --fromTime "2022-05-00T00:00:00.309Z" --emitMemberOnce false --disablePolling true https://apidg.gent.be/opendata/adlib2eventstream/v1/im/objecten
+`actor-init-ldes-client --pollinInterval 5000 --mimeType application/ld+json --context src/data/context.jsonld --fromTime "2022-05-00T00:00:00.309Z" --emitMemberOnce false --disablePolling true https://apidg.gent.be/opendata/adlib2eventstream/v1/im/objecten`
 
-`
 
 # find images using the IIIF manifest API. 
