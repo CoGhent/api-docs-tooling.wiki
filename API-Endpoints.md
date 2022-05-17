@@ -42,7 +42,12 @@ link: https://apidg.gent.be/opendata/adlib2eventstream/v1/industriemuseum/object
 
 ## Archief Gent (Objects)
 
-Event stream containing objects from the collection of Archief Gent. [more info here (todo:TINE)]
+Event stream containing objects from the collection of Archief Gent:
+- Old building plans Ghent (OA_535), 1671-1795. The collection contains around 3.500 drawings;
+- Photo-archive of Geo Pieters, a press photographer (122 pictures);
+- Pictures of the 'Stedelijke Commmissie van Monumenten en Stadsgezichten' (SCMS). At the moment 2.000 photos;
+- Collection of Wynantz, 1820-1823: 134 drawings of the city;
+- Kriegsalbum Gent, 1915-1916: 606 pictures of (German) soldiers during the First World War, made by German soldiers in Ghent.
 
 link: https://apidg.gent.be/opendata/adlib2eventstream/v1/archiefgent/objecten
 
