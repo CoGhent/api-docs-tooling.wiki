@@ -30,7 +30,7 @@ link: https://apidg.gent.be/opendata/adlib2eventstream/v1/stam/objecten
 
 ## Huis van Alijn (Objects)
 
-The event stream currently contains **8.123 records** from the collection of het **Huis van Alijn**.
+The event stream currently contains **8.123 records** from the collection of het **Huis van Alijn**. The mapping of the available metadata can be found [here](https://app.gitbook.com/o/-MaDy7qNCF9HTgoNJPP6/s/-MaDyFunOfBA0nHUQZv_/datamappings/overzicht-velden-datamapping). 
 The event stream of Huis van Alijn consists of the following **media**:
 
 | MEDIA                                    |       |
@@ -40,7 +40,7 @@ The event stream of Huis van Alijn consists of the following **media**:
 | Photo collection                         | 375   |
 | Documents                                | 1.368 |
 
-They are devided among the following **collections**:
+They are devided among the following **collections** (InformatieObject.gaatOver) (https://cidoc-crm.org/html/5.0.4/cidoc-crm.html#P129):
 
 | **LEVENSFASEN**     |       |
 |---------------------|-------|
