@@ -6,6 +6,7 @@ There are five eventstreams, one for every participating cultural heritage organ
 
 ## Design Museum Gent (Objects)
 
+The mapping of the available metadata in this event stream can be found [here](https://app.gitbook.com/o/-MaDy7qNCF9HTgoNJPP6/s/-MaDyFunOfBA0nHUQZv_/datamappings/overzicht-velden-datamapping).
 Event stream containing objects from the collection of Design Museum Gent. [more info here (todo:THIJS)]
 
 link: https://apidg.gent.be/opendata/adlib2eventstream/v1/dmg/objecten
@@ -24,6 +25,7 @@ link: https://apidg.gent.be/opendata/adlib2eventstream/v1/dmg/tentoonstellingen
 
 ## STAM (Objects)
 
+The mapping of the available metadata in this event stream can be found [here](https://app.gitbook.com/o/-MaDy7qNCF9HTgoNJPP6/s/-MaDyFunOfBA0nHUQZv_/datamappings/overzicht-velden-datamapping).
 Event stream containing objects from the collection of STAM (city museum of Ghent). [more info here (todo:CHLOE)]
 
 link: https://apidg.gent.be/opendata/adlib2eventstream/v1/stam/objecten
@@ -83,12 +85,14 @@ link: https://apidg.gent.be/opendata/adlib2eventstream/v1/hva/objecten
 
 ## Industriemuseum (Objects)
 
+The mapping of the available metadata in this event stream can be found [here](https://app.gitbook.com/o/-MaDy7qNCF9HTgoNJPP6/s/-MaDyFunOfBA0nHUQZv_/datamappings/overzicht-velden-datamapping).
 Event stream containing objects from the collection of Industriemuseum. [more info here (todo:SAAR)]
 
 link: https://apidg.gent.be/opendata/adlib2eventstream/v1/industriemuseum/objecten
 
 ## Archief Gent (Objects)
 
+The mapping of the available metadata in this event stream can be found [here](https://app.gitbook.com/o/-MaDy7qNCF9HTgoNJPP6/s/-MaDyFunOfBA0nHUQZv_/datamappings/overzicht-velden-datamapping).
 Event stream containing objects from the collection of Archief Gent:
 
 - Old building plans Ghent (OA_535), 1671-1795. The collection contains around 3.400 drawings. The drawings are recognized as 'masterpieces' by the government, due to their uniqueness and rarity in Flanders. Every drawings belongs to a file, which- in most cases - also contains an application form. So for example, we have the drawing 'OA_535_079_04_C_TE' that is part of the file 'OA_535_079_04'. The '_TE' refers to 'Tekening' (Dutch for 'drawing'). The application forms are not digitalized yet, but in the future, every file should consist a '_TE' and '_BR' (referring to 'brief', Dutch for 'letter'). On the website of CoGhent, it is only possible to search for pictures: every user should search on the object number of the drawing (for ex. OA_535_079_04_C_TE) AND NOT on the object number of the file. Some information, like the measurements, is unique for the drawing, other information, like the description, is relevant both for the drawing, as for the file in general. So, on the website, after looking for a drawing, people will be able to see both the specifics of the drawing, as the general file-information.
