@@ -31,7 +31,7 @@ link: https://apidg.gent.be/opendata/adlib2eventstream/v1/stam/objecten
 ## Huis van Alijn (Objects)
 
 The event stream currently contains **8.123 records** from the collection of het **Huis van Alijn**.
-The event stream of Huis van Alijn consists of following **media**:
+The event stream of Huis van Alijn consists of the following **media**:
 
 | MEDIA                                    |       |
 |------------------------------------------|-------|
