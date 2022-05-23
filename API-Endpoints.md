@@ -112,13 +112,15 @@ The records in the eventstream are centered around the following **collections**
 |                          | fabric                           |
 |                          | sample books                     |
 |                          | textile machines                 |
+|                          | passementerie                    |
 |                          | photos of textile factories (mainly in Ghent)|   
 | **Housing**              | photos mostly focused on worker's housing in Ghent such as **beluiken**|
 |                          | household appliances             |
+|                          | products for cleaning and personal hygiene|
 | **Energy**               | light bulbs and fittings         |
 |                          | switches and fuses               | 
 |                          | gas burners, gas mantles         |
-| **Printing**             | printing machines                |
+| **Printing**             | printing presses                 |
 |                          | printing blocks                  |
 |                          | letters                          |
 |                          | fonts                            |
