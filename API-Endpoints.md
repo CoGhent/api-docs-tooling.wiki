@@ -105,7 +105,16 @@ The event stream of Industriemuseum consists of the following **media**:
 | Posters                               | recordnumber starting with **AF**|
 | Documents                             | recordnumber starting with **D** |
 
-The records in the eventstream are centered around the following **collections**:
+The records in the eventstream are centered around the following **collections**: 
+| COLLECTIONS AND THEMES                |                                  |
+|---------------------------------------|----------------------------------|
+| **Textile**                           | interior textiles                |
+|                                       | fabric                           |
+|                                       | sample books                     |
+|                                       | textile machines                 |
+| **Housing**                           | photo's mostly focused on worker's housing in Ghent such as **beluiken**|
+
+, energy, electricity, housing (mostly worker's housing such as **beluiken**
 
 link: https://apidg.gent.be/opendata/adlib2eventstream/v1/industriemuseum/objecten
 
