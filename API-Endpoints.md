@@ -111,15 +111,18 @@ The records in the eventstream are centered around the following **collections**
 | **Textile**                           | interior textiles                |
 |                                       | fabric                           |
 |                                       | sample books                     |
-|                                       | textile machines             |
+|                                       | textile machines                 |
 |                                       | photos of textile factories (mainly in Ghent)|   
 | **Housing**                           | photos mostly focused on worker's housing in Ghent such as **beluiken**|
 |                                       | household appliances             |
-|**energy**                             | lamps         |
+| **energy**                            | light bulbs and fittings         |
 |                                       | switches and fuses               | 
+|                                       | gas burners, gas mantles         |
+| **printing**                          | printing machines                |
+|                                       | printing blocks                  |
+|                                       | letters                          |
+|                                       | fonts                            |
            
-, energy, electricity, housing (mostly worker's housing such as **beluiken**
-
 link: https://apidg.gent.be/opendata/adlib2eventstream/v1/industriemuseum/objecten
 
 ## Archief Gent (Objects)
