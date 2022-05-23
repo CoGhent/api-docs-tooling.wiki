@@ -105,7 +105,7 @@ The event stream of Industriemuseum consists of the following **media**:
 | Posters                               | recordnumber starting with **AF**|
 | Documents                             | recordnumber starting with **D** |
 
-
+The records in the eventstream are centered around the following **collections**:
 
 link: https://apidg.gent.be/opendata/adlib2eventstream/v1/industriemuseum/objecten
 
