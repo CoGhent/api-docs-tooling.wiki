@@ -55,8 +55,8 @@ They are divided among the following **collections** (InformatieObject.gaatOver)
 
 | **LEVENSFASEN**     |       |
 |---------------------|-------|
-| Geboorte            | 244   |
-| Onderwijs           | 371   |
+| geboorte            | 244   |
+| onderwijs           | 371   |
 | communie            | 203   |
 | huwelijk            | 406   |
 | dood/rouw           | 81    |
