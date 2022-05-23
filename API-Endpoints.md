@@ -94,8 +94,18 @@ link: https://apidg.gent.be/opendata/adlib2eventstream/v1/hva/objecten
 
 ## Industriemuseum (Objects)
 
-The mapping of the available metadata in this event stream can be found [here](https://app.gitbook.com/o/-MaDy7qNCF9HTgoNJPP6/s/-MaDyFunOfBA0nHUQZv_/datamappings/overzicht-velden-datamapping).
-Event stream containing objects from the collection of Industriemuseum. [more info here (todo:SAAR)]
+The event stream currently contains **8.792 records** from the collection of het **Industriemuseum**. The mapping of the available metadata in this event stream can be found [here](https://app.gitbook.com/o/-MaDy7qNCF9HTgoNJPP6/s/-MaDyFunOfBA0nHUQZv_/datamappings/overzicht-velden-datamapping).
+Event stream containing objects from the collection of Industriemuseum.
+
+The event stream of Industriemuseum consists of the following **media**:
+| MEDIA                                 |                                  |
+|---------------------------------------|----------------------------------|
+| Objects                               | recordnumber starting with **V** |
+| Photo Collection                      | recordnumber starting with **F** |
+| Posters                               | recordnumber starting with **AF**|
+| Documents                             | recordnumber starting with **D** |
+
+
 
 link: https://apidg.gent.be/opendata/adlib2eventstream/v1/industriemuseum/objecten
 
