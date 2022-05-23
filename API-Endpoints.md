@@ -122,7 +122,7 @@ Event stream containing objects from the collection of Archief Gent:
 
 link: https://apidg.gent.be/opendata/adlib2eventstream/v1/archiefgent/objecten
 
-## Theseaurus (all 5 institutions)
+## Thesaurus (all 5 institutions)
 ## Agent list (all 5 institutions)
 
 
