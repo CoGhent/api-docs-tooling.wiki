@@ -106,22 +106,22 @@ The event stream of Industriemuseum consists of the following **media**:
 | Documents                             | recordnumber starting with **D** |
 
 The records in the eventstream are centered around the following **collections**: 
-| COLLECTIONS AND THEMES                |                                  |
-|---------------------------------------|----------------------------------|
-| **Textile**                           | interior textiles                |
-|                                       | fabric                           |
-|                                       | sample books                     |
-|                                       | textile machines                 |
-|                                       | photos of textile factories (mainly in Ghent)|   
-| **Housing**                           | photos mostly focused on worker's housing in Ghent such as **beluiken**|
-|                                       | household appliances             |
-| **Energy**                            | light bulbs and fittings         |
-|                                       | switches and fuses               | 
-|                                       | gas burners, gas mantles         |
-| **Printing**                          | printing machines                |
-|                                       | printing blocks                  |
-|                                       | letters                          |
-|                                       | fonts                            |
+| COLLECTIONS AND THEMES                                                   |
+|--------------------------|----------------------------------|
+| **Textile**              | interior textiles                |
+|                          | fabric                           |
+|                          | sample books                     |
+|                          | textile machines                 |
+|                          | photos of textile factories (mainly in Ghent)|   
+| **Housing**              | photos mostly focused on worker's housing in Ghent such as **beluiken**|
+|                          | household appliances             |
+| **Energy**               | light bulbs and fittings         |
+|                          | switches and fuses               | 
+|                          | gas burners, gas mantles         |
+| **Printing**             | printing machines                |
+|                          | printing blocks                  |
+|                          | letters                          |
+|                          | fonts                            |
            
 link: https://apidg.gent.be/opendata/adlib2eventstream/v1/industriemuseum/objecten
 
