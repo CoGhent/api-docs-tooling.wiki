@@ -106,7 +106,7 @@ The event stream of Industriemuseum consists of the following **media**:
 | Documents                             | recordnumber starting with **D** |
 
 The records in the eventstream are centered around the following **collections**: 
-| COLLECTIONS AND THEMES                                                   |
+| COLLECTIONS AND THEMES   |                                  |
 |--------------------------|----------------------------------|
 | **Textile**              | interior textiles                |
 |                          | fabric                           |
