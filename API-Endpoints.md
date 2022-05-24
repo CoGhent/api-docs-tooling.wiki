@@ -34,7 +34,7 @@ link: https://apidg.gent.be/opendata/adlib2eventstream/v1/dmg/tentoonstellingen
 
 ## STAM (Objects)
 
-The mapping of the available metadata in this event stream can be found [here](https://app.gitbook.com/o/-MaDy7qNCF9HTgoNJPP6/s/-MaDyFunOfBA0nHUQZv_/datamappings/overzicht-velden-datamapping).
+The event stream currently contains **4.581 records** from the collection of **STAM - Stadsmuseum Gent**. The mapping of the available metadata in this event stream can be found [here](https://app.gitbook.com/o/-MaDy7qNCF9HTgoNJPP6/s/-MaDyFunOfBA0nHUQZv_/datamappings/overzicht-velden-datamapping).
 Event stream containing objects from the collection of STAM (city museum of Ghent). [more info here (todo:CHLOE)]
 
 link: https://apidg.gent.be/opendata/adlib2eventstream/v1/stam/objecten
