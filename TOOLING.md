@@ -184,11 +184,11 @@ WHERE {
 ```  
 *Properties and prefixes are fixed values, labels are not, e.g.*    
 ```  
-PREFIX standaard: <http://www.cidoc-crm.org/cidoc-crm/>
+PREFIX random: <http://www.cidoc-crm.org/cidoc-crm/>
  
 SELECT ?title FROM <http://stad.gent/ldes/hva> 
 WHERE { 
-  ?record standaard:P102_has_title ?title.
+  ?record random:P102_has_title ?title.
 } 
 ``` 
 
