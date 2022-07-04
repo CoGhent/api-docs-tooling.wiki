@@ -162,7 +162,10 @@ Search in the LDES (Linked Data Event Stream) for the field you want to query, e
  
 Once you know the OSLO mapping, you can find the CIDOC property in the OSLO context: https://apidg.gent.be/opendata/adlib2eventstream/v1/context/cultureel-erfgoed-object-ap.jsonld  
 
-![titel2](https://user-images.githubusercontent.com/78746096/177202981-92a29769-111b-4737-9c15-5a6277f81e47.png)
+![titel2](https://user-images.githubusercontent.com/78746096/177202981-92a29769-111b-4737-9c15-5a6277f81e47.png)  
+
+prefix = [http://www.cidoc-crm.org/cidoc-crm/](http://www.cidoc-crm.org/cidoc-crm/P102_has_title)  
+property = P102_has_title  
 
 
 ## Getting started  
