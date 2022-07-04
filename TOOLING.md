@@ -160,10 +160,11 @@ https://stad.gent/id/mensgemaaktobject/{PUBLISHING_INSTITUTION}/{PRIREF}/{TIMEST
 *run examples in https://stad.gent/sparql*  
 
 1. Titel  
+```
 PREFIX cidoc: <http://www.cidoc-crm.org/cidoc-crm/>
  
 SELECT ?title FROM <http://stad.gent/ldes/hva> 
 WHERE { 
   ?record cidoc:P102_has_title ?title.
 } 
-
+```
