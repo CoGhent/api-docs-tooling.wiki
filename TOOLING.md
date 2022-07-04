@@ -215,3 +215,17 @@ WHERE {
   ?objectnaam skos:prefLabel ?label
 }  
 ```  
+Exit skos when field 'objectnaam' is replaced by URI:  
+
+```  
+PREFIX cidoc: <http://www.cidoc-crm.org/cidoc-crm/>
+PREFIX skos: <[http://www.w3.org/2004/02/skos/core#](http://www.w3.org/2004/02/skos/core)>
+ 
+SELECT ?record ?title FROM <http://stad.gent/ldes/hva> 
+WHERE { 
+  ?record cidoc:P102_has_title ?title.
+  ?record cidoc:P41i_was_classified_by ?identifier.
+  ?identifier cidoc:P42_assigned <http://vocab.getty.edu/aat/300192646>.
+}  
+```  
+ 
