@@ -127,7 +127,7 @@ https://stad.gent/id/mensgemaaktobject/{PUBLISHING_INSTITUTION}/{PRIREF}/{TIMEST
 - purl: <http://purl.org/dc/terms/>  
 
 **Fields and properties**  
-|Structure|Field *(in Dutch)*|Meaning *(in Dutch)*|Occurences|OSLO *(in Dutch)* [^1]|SPARQL properties|  
+|Structure|Field *(in Dutch)*|Meaning *(in Dutch)*|Occurences [^1]|OSLO *(in Dutch)* [^2]|SPARQL properties|  
 |---------|----------|-----------|------|-------|-------------|     
 ||Instellingsnaam|https://www.projectcest.be/wiki/Publicatie:Invulboek_objecten/Veld/Naam_bewaarinstelling||MaterieelDing.beheerder|cidoc:P50_has_current_keeper|
 ||Objectnummer|https://www.projectcest.be/wiki/Publicatie:Invulboek_objecten/Veld/Waarde_objectnummer||1.Object.identificator<br>2.Identificator.identificator|1.adms:identifier<br>2.skos:notation<br>-> FILTER(datatype(?objectnaam) = <https://stad.gent/id/identificatiesysteem/priref>)<br>-> FILTER(datatype(?objectnaam) = <https://stad.gent/id/identificatiesysteem/objectnummer>)|
@@ -150,4 +150,5 @@ https://stad.gent/id/mensgemaaktobject/{PUBLISHING_INSTITUTION}/{PRIREF}/{TIMEST
 ||Afgebeeld onderwerp|https://www.projectcest.be/wiki/Publicatie:Invulboek_objecten/Veld/Naam_afgebeelde_gebeurtenis|[x]|Entiteit.type||
 ||Afgebeelde persoon/instelling|https://www.projectcest.be/wiki/Publicatie:Invulboek_objecten/Veld/Naam_afgebeelde_persoon_of_instelling|[x]|Entiteit.type||
 
-[^1]: Custom query needed to get all different occurrences per record
+[^1]: Custom query needed to get all different occurrences per record  
+[^2]: Linked Data Event Streams use the OSLO standard; translation to cidoc properties can be done via context
