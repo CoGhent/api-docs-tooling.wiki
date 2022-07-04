@@ -119,7 +119,7 @@ https://stad.gent/id/mensgemaaktobject/{PUBLISHING_INSTITUTION}/{PRIREF}/{TIMEST
 ## **3. Fields, prefixes and properties**  
 
 ### **Prefixes**  
-- cidoc: <http://www.cidoc-crm.org/cidoc-crm/>  
+- CIDOC: <http://www.cidoc-crm.org/cidoc-crm/>  
 - adms: <[http://www.w3.org/ns/adms#](http://www.w3.org/ns/adms)>  
 - la: <https://linked.art/ns/terms/>  
 - skos: <[http://www.w3.org/2004/02/skos/core#](http://www.w3.org/2004/02/skos/core)>  
@@ -152,6 +152,11 @@ https://stad.gent/id/mensgemaaktobject/{PUBLISHING_INSTITUTION}/{PRIREF}/{TIMEST
 
 [^1]: Custom query needed to get all different occurrences per record  
 [^2]: Linked Data Event Streams use the OSLO standard; translation to CIDOC properties can be done via context  
+
+### **Retrieve properties**  
+
+1. CIDOC  
+
 
 ## Getting started  
 
