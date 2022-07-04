@@ -276,9 +276,88 @@ WHERE {
 } 
 ```  
 
-### LDES specifications  
+### LDES specifications *linken naar LDES doc*
 
 1. Versioning  
-
-
+Query results include all versions of an object. If you only want the latest version included in the results, you'll have to specify this:  
  
+```  
+PREFIX purl: <http://purl.org/dc/terms/>
+ 
+SELECT ?versie ?priref FROM <http://stad.gent/ldes/hva>
+WHERE { 
+?versie purl:isVersionOf ?priref.
+} 
+```  
+
+```  
+PREFIX purl: <http://purl.org/dc/terms/>
+ 
+SELECT ?versie ?priref FROM <http://stad.gent/ldes/hva>
+WHERE { 
+?versie purl:isVersionOf ?priref.
+} ORDER BY DESC(?versie)
+```  
+
+```  
+PREFIX purl: <http://purl.org/dc/terms/>
+ 
+SELECT DISTINCT ?priref
+WHERE {
+SELECT ?versie ?priref FROM <http://stad.gent/ldes/hva>
+WHERE { 
+?versie purl:isVersionOf ?priref.
+} ORDER BY DESC(?versie)
+}
+```  
+
+```  
+PREFIX purl: <http://purl.org/dc/terms/>
+PREFIX cidoc: <http://www.cidoc-crm.org/cidoc-crm/>
+PREFIX skos: <[http://www.w3.org/2004/02/skos/core#](http://www.w3.org/2004/02/skos/core)>
+ 
+SELECT DISTINCT ?priref ?label
+WHERE {
+   SELECT ?versie ?priref ?label FROM <http://stad.gent/ldes/hva>
+   WHERE { 
+     
+     ?versie purl:isVersionOf ?priref.
+ 
+     ?versie cidoc:P128_carries ?draagt.
+     ?draagt cidoc:P129_is_about ?over.
+     ?over cidoc:P2_has_type ?type.
+     ?type skos:prefLabel ?label.
+ 
+     FILTER (regex(?label, "koffie", "i"))
+ 
+   } ORDER BY DESC(?versie)
+}  
+```  
+
+### Virtuoso limitations  
+
+Results are limited to a 1.000 rows. To get more rows, use OFFSET and LIMIT:  
+
+```  
+PREFIX purl: <http://purl.org/dc/terms/>
+PREFIX cidoc: <http://www.cidoc-crm.org/cidoc-crm/>
+PREFIX skos: <[http://www.w3.org/2004/02/skos/core#](http://www.w3.org/2004/02/skos/core)>
+ 
+   SELECT DISTINCT ?priref ?label
+   WHERE {
+     SELECT ?versie ?priref ?label FROM <http://stad.gent/ldes/hva>
+     WHERE { 
+     
+       ?versie purl:isVersionOf ?priref.
+       ?versie cidoc:P128_carries ?draagt.
+       ?draagt cidoc:P129_is_about ?over.
+       ?over cidoc:P2_has_type ?type.
+       ?type skos:prefLabel ?label.
+ 
+       FILTER (regex(?label, "^circus$", "i"))
+ 
+     } ORDER BY DESC(?versie)
+  }
+LIMIT 1000
+OFFSET 1000  
+```  
