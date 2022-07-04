@@ -156,7 +156,8 @@ https://stad.gent/id/mensgemaaktobject/{PUBLISHING_INSTITUTION}/{PRIREF}/{TIMEST
 ### **Retrieve properties**  
 
 1. CIDOC  
-
+Search in the LDES (Linked Data Event Stream) for the field you want to query, e.g. 'Titel', and its OSLO mapping (Mensgemaakt.Object.titel):  
+![alt text](titel.png) 
 
 ## Getting started  
 
