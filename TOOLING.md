@@ -98,6 +98,8 @@ https://stad.gent/id/mensgemaaktobject/{PUBLISHING_INSTITUTION}/{PRIREF}/{TIMEST
 ***
 # How to SPARQL (Virtuoso and Comunica)
 
-
+**1. Linked Data Event Streams**
+**2. Endpoints**
+**3. Fields, prefixes and properties**
 
 
