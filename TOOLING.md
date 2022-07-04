@@ -134,7 +134,7 @@ https://stad.gent/id/mensgemaaktobject/{PUBLISHING_INSTITUTION}/{PRIREF}/{TIMEST
 ||Titel|https://www.projectcest.be/wiki/Publicatie:Invulboek_objecten/Veld/Titel||MensgemaaktObject.titel|cidoc:P102_has_title|
 ||Beschrijving|https://www.projectcest.be/wiki/Publicatie:Invulboek_objecten/Veld/Korte_beschrijving||Entiteit.beschrijving|cidoc:P3_has_note|
 ||Beeld|nvt||Entiteit.isHetOnderwerpVan|cidoc:P129i_is_subject_of|
-|**Identificatie**|||**Entiteit.classificatie**|**cidoc:P41i_was_classified_by**|
+|**Identificatie**||||**Entiteit.classificatie**|**cidoc:P41i_was_classified_by**|
 ||Objectcategorie|https://www.projectcest.be/wiki/Publicatie:Invulboek_objecten/Veld/Term_objectcategorie|[x]|Classificatie.toegekendType|1.cidoc:P42_assigned<br>2.skos:prefLabel<br>+<br>*1.cidoc:P2_has_type*<br>*2.rdfs:label: objectnaam*|
 
 
