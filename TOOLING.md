@@ -157,7 +157,8 @@ https://stad.gent/id/mensgemaaktobject/{PUBLISHING_INSTITUTION}/{PRIREF}/{TIMEST
 
 1. CIDOC  
 Search in the LDES (Linked Data Event Stream) for the field you want to query, e.g. 'Titel', and its OSLO mapping (Mensgemaakt.Object.titel):  
-![alt text](titel.png) 
+![titel](https://user-images.githubusercontent.com/78746096/177202780-b7d5ebff-8f57-449b-8a75-8a7aa1cc3f5e.png)
+ 
 
 ## Getting started  
 
@@ -181,7 +182,7 @@ PREFIX cidoc: <http://www.cidoc-crm.org/cidoc-crm/>
 SELECT ?ojectnaam FROM <http://stad.gent/ldes/hva> 
 WHERE { 
   ?record cidoc:P41i_was_classified_by ?identifier.
-  ?identifier cidoc:P42_assigned ?ojectnaam.
+  ?identifier cidoc:P42_assigned ?objectnaam.
 } 
 ```  
 
