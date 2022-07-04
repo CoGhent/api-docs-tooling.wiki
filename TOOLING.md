@@ -96,9 +96,8 @@ https://stad.gent/id/mensgemaaktobject/{PUBLISHING_INSTITUTION}/{PRIREF}/{TIMEST
  {PASTE HERE}
 
 ***
-# virtuoso (SPARQL Stad Gent)
-***
-# Comunica
+# How to SPARQL (Virtuoso and Comunica)
+
 
 
 
