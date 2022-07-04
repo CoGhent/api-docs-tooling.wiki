@@ -250,4 +250,35 @@ WHERE {
 }
 ```  
 
+4. Multiple endpoints  
+
+```  
+PREFIX cidoc: <http://www.cidoc-crm.org/cidoc-crm/>
+ 
+SELECT ?title 
+FROM <http://stad.gent/ldes/hva> 
+FROM <http://stad.gent/ldes/dmg> 
+WHERE { 
+  ?start cidoc:P102_has_title ?title.
+} 
+```  
+
+5. Filter (e.g. filter by 'Gent' in title)  
+
+```  
+PREFIX cidoc: <http://www.cidoc-crm.org/cidoc-crm/>
+ 
+SELECT ?title 
+FROM <http://stad.gent/ldes/hva> 
+WHERE { 
+  ?start cidoc:P102_has_title ?title.
+  FILTER (regex(?title, "Gent", "i"))
+} 
+```  
+
+### LDES specifications  
+
+1. Versioning  
+
+
  
