@@ -181,7 +181,17 @@ SELECT ?title FROM <http://stad.gent/ldes/hva>
 WHERE { 
   ?record cidoc:P102_has_title ?title.
 } 
-```
+```  
+*Properties and prefixes are fixed values, labels are not, e.g.  
+```  
+PREFIX standaard: <http://www.cidoc-crm.org/cidoc-crm/>
+ 
+SELECT ?title FROM <http://stad.gent/ldes/hva> 
+WHERE { 
+  ?record standaard:P102_has_title ?title.
+} 
+```*  
+
 2. Objectnaam  
 ```  
 PREFIX cidoc: <http://www.cidoc-crm.org/cidoc-crm/>
