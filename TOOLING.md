@@ -98,7 +98,7 @@ https://stad.gent/id/mensgemaaktobject/{PUBLISHING_INSTITUTION}/{PRIREF}/{TIMEST
 ***
 # How to SPARQL (Virtuoso and Comunica)
 
-**1. Linked Data Event Streams**  
+## **1. Linked Data Event Streams**  
 |Abbreviation|Publishing organisation|LDES|
 |---------|----------|-----------|
 |dmg|Design Museum Gent|https://apidg.gent.be/opendata/adlib2eventstream/v1/dmg/objecten|
@@ -107,7 +107,7 @@ https://stad.gent/id/mensgemaaktobject/{PUBLISHING_INSTITUTION}/{PRIREF}/{TIMEST
 |stam|STAM|https://apidg.gent.be/opendata/adlib2eventstream/v1/stam/objecten|
 |archiefgent|Archief Gent|https://apidg.gent.be/opendata/adlib2eventstream/v1/archiefgent/objecten| 
 
-**2. Endpoints**  
+## **2. Endpoints**  
 |Abbreviation|Publishing organisation|Endpoints|
 |---------|----------|-----------|
 |dmg|Design Museum Gent|https://stad.gent/ldes/dmg|
@@ -116,9 +116,9 @@ https://stad.gent/id/mensgemaaktobject/{PUBLISHING_INSTITUTION}/{PRIREF}/{TIMEST
 |stam|STAM|https://stad.gent/ldes/stam|
 |archiefgent|Archief Gent|https://stad.gent/ldes/archief|  
  
-**3. Fields, prefixes and properties**  
+## **3. Fields, prefixes and properties**  
 
-**Prefixes**  
+### **Prefixes**  
 - cidoc: <http://www.cidoc-crm.org/cidoc-crm/>  
 - adms: <[http://www.w3.org/ns/adms#](http://www.w3.org/ns/adms)>  
 - la: <https://linked.art/ns/terms/>  
@@ -126,7 +126,7 @@ https://stad.gent/id/mensgemaaktobject/{PUBLISHING_INSTITUTION}/{PRIREF}/{TIMEST
 - rdfs: <[http://www.w3.org/2000/01/rdf-schema#](http://www.w3.org/2000/01/rdf-schema)>  
 - purl: <http://purl.org/dc/terms/>  
 
-**Fields and properties**  
+### **Fields and properties**  
 |Structure|Field *(in Dutch)*|Meaning *(in Dutch)*|Occurences [^1]|OSLO *(in Dutch)* [^2]|SPARQL properties|  
 |---------|----------|-----------|------|-------|-------------|     
 ||Instellingsnaam|https://www.projectcest.be/wiki/Publicatie:Invulboek_objecten/Veld/Naam_bewaarinstelling||MaterieelDing.beheerder|cidoc:P50_has_current_keeper|
@@ -151,4 +151,12 @@ https://stad.gent/id/mensgemaaktobject/{PUBLISHING_INSTITUTION}/{PRIREF}/{TIMEST
 ||Afgebeelde persoon/instelling|https://www.projectcest.be/wiki/Publicatie:Invulboek_objecten/Veld/Naam_afgebeelde_persoon_of_instelling|[x]|Entiteit.type||
 
 [^1]: Custom query needed to get all different occurrences per record  
-[^2]: Linked Data Event Streams use the OSLO standard; translation to cidoc properties can be done via context
+[^2]: Linked Data Event Streams use the OSLO standard; translation to cidoc properties can be done via context  
+
+## Getting started  
+
+### Examples  
+
+*run examples in https://stad.gent/sparql*  
+
+
