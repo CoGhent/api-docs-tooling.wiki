@@ -117,13 +117,17 @@ https://stad.gent/id/mensgemaaktobject/{PUBLISHING_INSTITUTION}/{PRIREF}/{TIMEST
 |archiefgent|Archief Gent|https://stad.gent/ldes/archief|  
  
 **3. Fields, prefixes and properties**  
+
 **Prefixes**  
 - cidoc: <http://www.cidoc-crm.org/cidoc-crm/>  
 - adms: <[http://www.w3.org/ns/adms#](http://www.w3.org/ns/adms)>  
 - la: <https://linked.art/ns/terms/>  
 - skos: <[http://www.w3.org/2004/02/skos/core#](http://www.w3.org/2004/02/skos/core)>  
 - rdfs: <[http://www.w3.org/2000/01/rdf-schema#](http://www.w3.org/2000/01/rdf-schema)>  
-- purl: <http://purl.org/dc/terms/>    
+- purl: <http://purl.org/dc/terms/>  
+
+**Fields and properties**  
+
 
 
 
