@@ -202,7 +202,7 @@ WHERE {
   ?identifier cidoc:P42_assigned ?objectnaam.
 } 
 ```  
-First query gives URIs, not labels; enter skos:
+Above query gives URIs, not labels; enter skos:
 
 ```  
 PREFIX cidoc: <http://www.cidoc-crm.org/cidoc-crm/>
