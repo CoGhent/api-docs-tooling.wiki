@@ -168,3 +168,13 @@ WHERE {
   ?record cidoc:P102_has_title ?title.
 } 
 ```
+2. Objectnaam  
+```  
+PREFIX cidoc: <http://www.cidoc-crm.org/cidoc-crm/>
+ 
+SELECT ?ojectnaam FROM <http://stad.gent/ldes/hva> 
+WHERE { 
+  ?record cidoc:P41i_was_classified_by ?identifier.
+  ?identifier cidoc:P42_assigned ?ojectnaam.
+} 
+```
