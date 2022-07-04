@@ -210,7 +210,7 @@ Enter skos:
 
 ```  
 PREFIX cidoc: <http://www.cidoc-crm.org/cidoc-crm/>
-PREFIX skos: <[http://www.w3.org/2004/02/skos/core#](http://www.w3.org/2004/02/skos/core)>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
  
 SELECT ?label FROM <http://stad.gent/ldes/hva> 
 WHERE { 
