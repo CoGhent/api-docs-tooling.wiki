@@ -182,7 +182,7 @@ WHERE {
   ?record cidoc:P102_has_title ?title.
 } 
 ```  
-*Properties and prefixes are fixed values, labels are not, e.g.*    
+*Properties and prefixes are fixed values, names of the prefixes are not, e.g.*    
 ```  
 PREFIX random: <http://www.cidoc-crm.org/cidoc-crm/>
  
@@ -202,6 +202,7 @@ WHERE {
   ?identifier cidoc:P42_assigned ?objectnaam.
 } 
 ```  
+First query gives URIs, not labels; enter skos:
 
 ```  
 PREFIX cidoc: <http://www.cidoc-crm.org/cidoc-crm/>
