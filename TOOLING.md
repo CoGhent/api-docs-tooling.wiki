@@ -151,7 +151,7 @@ https://stad.gent/id/mensgemaaktobject/{PUBLISHING_INSTITUTION}/{PRIREF}/{TIMEST
 ||Afgebeelde persoon/instelling|https://www.projectcest.be/wiki/Publicatie:Invulboek_objecten/Veld/Naam_afgebeelde_persoon_of_instelling|[x]|Entiteit.type||
 
 [^1]: Custom query needed to get all different occurrences per record  
-[^2]: Linked Data Event Streams use the OSLO standard; translation to cidoc properties can be done via context  
+[^2]: Linked Data Event Streams use the OSLO standard; translation to CIDOC properties can be done via context  
 
 ## Getting started  
 
