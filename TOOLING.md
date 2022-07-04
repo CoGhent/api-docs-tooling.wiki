@@ -99,7 +99,7 @@ https://stad.gent/id/mensgemaaktobject/{PUBLISHING_INSTITUTION}/{PRIREF}/{TIMEST
 # How to SPARQL (Virtuoso and Comunica)
 
 **1. Linked Data Event Streams**  
-|abbreviation|publishing organisation|LDES|
+|Abbreviation|Publishing organisation|LDES|
 |---------|----------|-----------|
 |dmg|Design Museum Gent|https://apidg.gent.be/opendata/adlib2eventstream/v1/dmg/objecten|
 |hva|Huis van Alijn|https://apidg.gent.be/opendata/adlib2eventstream/v1/hva/objecten|
@@ -108,7 +108,7 @@ https://stad.gent/id/mensgemaaktobject/{PUBLISHING_INSTITUTION}/{PRIREF}/{TIMEST
 |archiefgent|Archief Gent|https://apidg.gent.be/opendata/adlib2eventstream/v1/archiefgent/objecten| 
 
 **2. Endpoints**  
-|abbreviation|publishing organisation|Endpoints|
+|Abbreviation|Publishing organisation|Endpoints|
 |---------|----------|-----------|
 |dmg|Design Museum Gent|https://stad.gent/ldes/dmg|
 |hva|Huis van Alijn|https://stad.gent/ldes/hva|
@@ -127,7 +127,7 @@ https://stad.gent/id/mensgemaaktobject/{PUBLISHING_INSTITUTION}/{PRIREF}/{TIMEST
 - purl: <http://purl.org/dc/terms/>  
 
 **Fields and properties**  
-|Structure|Field|Meaning|Occurences|OSLO|SPARQL properties|  
+|Structure|Field *(in Dutch)*|Meaning *(in Dutch)*|Occurences|OSLO *(in Dutch)*|SPARQL properties|  
 |---------|----------|-----------|------|-------|-------------|     
 ||Instellingsnaam|https://www.projectcest.be/wiki/Publicatie:Invulboek_objecten/Veld/Naam_bewaarinstelling||MaterieelDing.beheerder|cidoc:P50_has_current_keeper|
 ||Objectnummer|https://www.projectcest.be/wiki/Publicatie:Invulboek_objecten/Veld/Waarde_objectnummer||1. Object.identificator 2. Identificator.identificator|1. adms:identifier 2. skos:notation|
