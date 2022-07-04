@@ -177,4 +177,16 @@ WHERE {
   ?record cidoc:P41i_was_classified_by ?identifier.
   ?identifier cidoc:P42_assigned ?ojectnaam.
 } 
-```
+```  
+
+```  
+PREFIX cidoc: <http://www.cidoc-crm.org/cidoc-crm/>
+PREFIX skos: <[http://www.w3.org/2004/02/skos/core#](http://www.w3.org/2004/02/skos/core)>
+ 
+SELECT ?label FROM <http://stad.gent/ldes/hva> 
+WHERE { 
+  ?record cidoc:P41i_was_classified_by ?identifier.
+  ?identifier cidoc:P42_assigned ?objectnaam.
+  ?objectnaam skos:prefLabel ?label
+}  
+```  
