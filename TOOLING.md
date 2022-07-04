@@ -128,7 +128,7 @@ https://stad.gent/id/mensgemaaktobject/{PUBLISHING_INSTITUTION}/{PRIREF}/{TIMEST
 
 **Fields and properties**  
 |Structure|Field|Meaning|Occurences|OSLO|SPARQL properties|  
-|---------|----------|-----------|------|-------|-------------|-------------|    
+|---------|----------|-----------|------|-------|-------------|     
 |Structure|Instellingsnaam|https://www.projectcest.be/wiki/Publicatie:Invulboek_objecten/Veld/Naam_bewaarinstelling|[]|MaterieelDing.beheerder|cidoc:P50_has_current_keeper|  
 
 
