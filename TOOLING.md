@@ -99,6 +99,7 @@ https://stad.gent/id/mensgemaaktobject/{PUBLISHING_INSTITUTION}/{PRIREF}/{TIMEST
 # How to SPARQL (Virtuoso and Comunica)
 
 **1. Linked Data Event Streams**  
+| Huis van Alijn | https://apidg.gent.be/opendata/adlib2eventstream/v1/hva/objecten |
 **2. Endpoints**  
 **3. Fields, prefixes and properties**  
 
