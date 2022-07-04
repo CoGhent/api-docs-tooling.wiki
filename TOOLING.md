@@ -131,4 +131,10 @@ https://stad.gent/id/mensgemaaktobject/{PUBLISHING_INSTITUTION}/{PRIREF}/{TIMEST
 |---------|----------|-----------|------|-------|-------------|     
 ||Instellingsnaam|https://www.projectcest.be/wiki/Publicatie:Invulboek_objecten/Veld/Naam_bewaarinstelling||MaterieelDing.beheerder|cidoc:P50_has_current_keeper|
 ||Objectnummer|https://www.projectcest.be/wiki/Publicatie:Invulboek_objecten/Veld/Waarde_objectnummer||1.Object.identificator<br>2.Identificator.identificator|1.adms:identifier<br>2.skos:notation<br>-> FILTER(datatype(?objectnaam) = <https://stad.gent/id/identificatiesysteem/priref>)<br>-> FILTER(datatype(?objectnaam) = <https://stad.gent/id/identificatiesysteem/objectnummer>)|
+||Titel|https://www.projectcest.be/wiki/Publicatie:Invulboek_objecten/Veld/Titel||MensgemaaktObject.titel|cidoc:P102_has_title|
+||Beschrijving|https://www.projectcest.be/wiki/Publicatie:Invulboek_objecten/Veld/Korte_beschrijving||Entiteit.beschrijving|cidoc:P3_has_note|
+||Beeld|nvt||Entiteit.isHetOnderwerpVan|cidoc:P129i_is_subject_of|
+|**Identificatie**|||**Entiteit.classificatie**|**cidoc:P41i_was_classified_by**|
+||Objectcategorie|https://www.projectcest.be/wiki/Publicatie:Invulboek_objecten/Veld/Term_objectcategorie|[x]|Classificatie.toegekendType|1.cidoc:P42_assigned<br>2.skos:prefLabel<br>+<br>*1.cidoc:P2_has_type*<br>*2.rdfs:label: objectnaam*|
+
 
