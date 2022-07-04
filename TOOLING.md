@@ -231,4 +231,23 @@ WHERE {
   ?identifier cidoc:P42_assigned <http://vocab.getty.edu/aat/300192646>.
 }  
 ```  
+
+3. Multiple fields  
+
+```  
+PREFIX cidoc: <http://www.cidoc-crm.org/cidoc-crm/>
+PREFIX skos: <[http://www.w3.org/2004/02/skos/core#](http://www.w3.org/2004/02/skos/core)>
+PREFIX rdfs: <[http://www.w3.org/2000/01/rdf-schema#](http://www.w3.org/2000/01/rdf-schema)>
+ 
+SELECT ?title ?d ?objectnaam FROM <http://stad.gent/ldes/hva> 
+WHERE { 
+  ?start cidoc:P102_has_title ?title.
+  ?start cidoc:P41i_was_classified_by ?object.
+  ?object cidoc:P42_assigned ?is.
+  ?is skos:prefLabel ?objectnaam.
+  ?object cidoc:P2_has_type ?c.
+  ?c rdfs:label ?d
+}
+```  
+
  
