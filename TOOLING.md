@@ -145,6 +145,9 @@ https://stad.gent/id/mensgemaaktobject/{PUBLISHING_INSTITUTION}/{PRIREF}/{TIMEST
 |**Thema's**||||**MensgemaaktObject.draagt**|**cidoc:P128_carries**|
 ||Geassocieerd onderwerp|https://www.projectcest.be/wiki/Publicatie:Invulboek_objecten/Veld/Naam_geassocieerd_concept|[x]|1.InformatieObject.gaatOver<br>2.Entiteit.type|1.cidoc:P129_is_about<br>2.cidoc:P2_has_type<br>3.skos:prefLabel|
 ||Geassocieerde persoon/instelling|https://www.projectcest.be/wiki/Publicatie:Invulboek_objecten/Veld/Naam_geassocieerde_persoon_of_instelling|[x]|1.InformatieObject.verwijstNaar<br>2.Entiteit.type|1.cidoc:P67_refers_to<br>2.cidoc:P2_has_type<br>3.rdfs:label|
-||Geassocieerde periode|nvt|[x]|
+||Geassocieerde periode|nvt|[x]|1.InformatieObject.verwijstNaar<br>2.Entiteit.type|1.cidoc:P67_refers_to<br>2.cidoc:P2_has_type<br>3.skos:prefLabel|
+|**Iconografie**||||**Entiteit.beeldtUit**|**cidoc:P62_depicts?**|
+||Afgebeeld onderwerp|https://www.projectcest.be/wiki/Publicatie:Invulboek_objecten/Veld/Naam_afgebeelde_gebeurtenis|[x]|Entiteit.type||
+||Afgebeelde persoon/instelling|https://www.projectcest.be/wiki/Publicatie:Invulboek_objecten/Veld/Naam_afgebeelde_persoon_of_instelling|[x]|Entiteit.type||
 
 
