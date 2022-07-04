@@ -136,5 +136,15 @@ https://stad.gent/id/mensgemaaktobject/{PUBLISHING_INSTITUTION}/{PRIREF}/{TIMEST
 ||Beeld|nvt||Entiteit.isHetOnderwerpVan|cidoc:P129i_is_subject_of|
 |**Identificatie**||||**Entiteit.classificatie**|**cidoc:P41i_was_classified_by**|
 ||Objectcategorie|https://www.projectcest.be/wiki/Publicatie:Invulboek_objecten/Veld/Term_objectcategorie|[x]|Classificatie.toegekendType|1.cidoc:P42_assigned<br>2.skos:prefLabel<br>+<br>*1.cidoc:P2_has_type*<br>*2.rdfs:label: objectnaam*|
+||Objectnaam|https://www.projectcest.be/wiki/Publicatie:Invulboek_objecten/Veld/Term_objectnaam|[x]|Classificatie.toegekendType|1.cidoc:P42_assigned<br>2.skos:prefLabel<br>+<br>*1.cidoc:P2_has_type*<br>*2.rdfs:label: objectnaam*|
+|**Productie**||||**MaterieelDing.productie**|**cidoc:P108i_was_produced_by**|
+||Vervaardiger|https://www.projectcest.be/wiki/Publicatie:Invulboek_objecten/Veld/Naam_vervaardiger|[x]|Activiteit.uitgevoerdDoor|1.cidoc:P14_carried_out_by<br>2.la:equivalent<br>3.rdfs:label|
+||Rol vervaardiger|https://www.projectcest.be/wiki/Publicatie:Invulboek_objecten/Veld/Rol_vervaardiger|[x]|Rol.activiteit<br>Rol.rol|1.?<br>2.?<br>3.skos:prefLabel|
+||Datering|https://www.projectcest.be/wiki/Publicatie:Invulboek_objecten/Veld/Begindatum||Gebeurtenis.tijd|cidoc:P4_has_time-span|
+||Plaats vervaardiging|https://www.projectcest.be/wiki/Publicatie:Invulboek_objecten/Veld/Naam_plaats_vervaardiging|[x]|Gebeurtenis.plaats|1.1.	cidoc:P7_took_place_at<br>2.la:equivalent<br>3.skos:prefLabel|
+|**Thema's**||||**MensgemaaktObject.draagt**|**cidoc:P128_carries**|
+||Geassocieerd onderwerp|https://www.projectcest.be/wiki/Publicatie:Invulboek_objecten/Veld/Naam_geassocieerd_concept|[x]|1.InformatieObject.gaatOver<br>2.Entiteit.type|1.cidoc:P129_is_about<br>2.cidoc:P2_has_type<br>3.skos:prefLabel|
+||Geassocieerde persoon/instelling|https://www.projectcest.be/wiki/Publicatie:Invulboek_objecten/Veld/Naam_geassocieerde_persoon_of_instelling|[x]|1.InformatieObject.verwijstNaar<br>2.Entiteit.type|1.cidoc:P67_refers_to<br>2.cidoc:P2_has_type<br>3.rdfs:label|
+||Geassocieerde periode|nvt|[x]|
 
 
