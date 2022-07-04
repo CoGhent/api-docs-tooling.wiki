@@ -130,5 +130,5 @@ https://stad.gent/id/mensgemaaktobject/{PUBLISHING_INSTITUTION}/{PRIREF}/{TIMEST
 |Structure|Field *(in Dutch)*|Meaning *(in Dutch)*|Occurences|OSLO *(in Dutch)*|SPARQL properties|  
 |---------|----------|-----------|------|-------|-------------|     
 ||Instellingsnaam|https://www.projectcest.be/wiki/Publicatie:Invulboek_objecten/Veld/Naam_bewaarinstelling||MaterieelDing.beheerder|cidoc:P50_has_current_keeper|
-||Objectnummer|https://www.projectcest.be/wiki/Publicatie:Invulboek_objecten/Veld/Waarde_objectnummer||1.Object.identificator<br>2.Identificator.identificator|1.adms:identifier<br>2.skos:notation|
+||Objectnummer|https://www.projectcest.be/wiki/Publicatie:Invulboek_objecten/Veld/Waarde_objectnummer||1.Object.identificator<br>2.Identificator.identificator|1.adms:identifier<br>2.skos:notation<br>-> FILTER(datatype(?objectnaam) = <https://stad.gent/id/identificatiesysteem/priref>)<br>-> FILTER(datatype(?objectnaam) = <https://stad.gent/id/identificatiesysteem/objectnummer>)|
 
