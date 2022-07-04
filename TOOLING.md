@@ -196,13 +196,17 @@ WHERE {
 ```  
 PREFIX cidoc: <http://www.cidoc-crm.org/cidoc-crm/>
  
-SELECT ?ojectnaam FROM <http://stad.gent/ldes/hva> 
+SELECT ?objectnaam FROM <http://stad.gent/ldes/hva> 
 WHERE { 
   ?record cidoc:P41i_was_classified_by ?identifier.
   ?identifier cidoc:P42_assigned ?objectnaam.
 } 
 ```  
-Above query gives URIs, not labels; enter skos:
+Above query gives URIs, not labels:  
+
+![query](https://user-images.githubusercontent.com/78746096/177205283-b748f467-bffa-43f7-b8f3-905f8f284a15.png)
+
+Enter skos:
 
 ```  
 PREFIX cidoc: <http://www.cidoc-crm.org/cidoc-crm/>
