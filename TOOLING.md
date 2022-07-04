@@ -99,7 +99,7 @@ https://stad.gent/id/mensgemaaktobject/{PUBLISHING_INSTITUTION}/{PRIREF}/{TIMEST
 # How to SPARQL (Virtuoso and Comunica)
 
 **1. Linked Data Event Streams**  
-|abbreviation|publishing organisation|example|
+|abbreviation|publishing organisation|LDES|
 |---------|----------|-----------|
 |dmg|Design Museum Gent|https://apidg.gent.be/opendata/adlib2eventstream/v1/dmg/objecten|
 |hva|Huis van Alijn|https://apidg.gent.be/opendata/adlib2eventstream/v1/hva/objecten|
@@ -108,6 +108,14 @@ https://stad.gent/id/mensgemaaktobject/{PUBLISHING_INSTITUTION}/{PRIREF}/{TIMEST
 |archiefgent|Archief Gent|https://apidg.gent.be/opendata/adlib2eventstream/v1/archiefgent/objecten| 
 
 **2. Endpoints**  
+|abbreviation|publishing organisation|Endpoints|
+|---------|----------|-----------|
+|dmg|Design Museum Gent|https://stad.gent/ldes/dmg|
+|hva|Huis van Alijn|https://stad.gent/ldes/hva|
+|industriemuseum|Industriemuseum|https://stad.gent/ldes/industriemuseum|
+|stam|STAM|https://stad.gent/ldes/stam|
+|archiefgent|Archief Gent|https://stad.gent/ldes/archief|  
+ 
 **3. Fields, prefixes and properties**  
 
 
