@@ -149,7 +149,10 @@ link: https://apidg.gent.be/opendata/adlib2eventstream/v1/archiefgent/objecten
 ## Thesaurus (all 5 institutions)  
 
 link: https://apidg.gent.be/opendata/adlib2eventstream/v1/adlib/thesaurus  
-## Agent list (all 5 institutions)
+
+## Agent list (all 5 institutions)  
+
+link: https://apidg.gent.be/opendata/adlib2eventstream/v1/adlib/personen  
 
 
 # storage API 
