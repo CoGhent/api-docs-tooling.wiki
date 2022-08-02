@@ -128,6 +128,7 @@ https://stad.gent/id/mensgemaaktobject/{PUBLISHING_INSTITUTION}/{PRIREF}/{TIMEST
 - skos: <[http://www.w3.org/2004/02/skos/core#](http://www.w3.org/2004/02/skos/core)>  
 - rdfs: <[http://www.w3.org/2000/01/rdf-schema#](http://www.w3.org/2000/01/rdf-schema)>  
 - purl: <http://purl.org/dc/terms/>  
+- owl: <http://www.w3.org/2002/07/owl#>
 
 ### **Fields and properties objects**  
 |Structure|Field *(in Dutch)*|Meaning *(in Dutch)*|Occurences [^1]|OSLO *(in Dutch)* [^2]|SPARQL properties|  
