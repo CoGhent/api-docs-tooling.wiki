@@ -129,7 +129,7 @@ https://stad.gent/id/mensgemaaktobject/{PUBLISHING_INSTITUTION}/{PRIREF}/{TIMEST
 - rdfs: <[http://www.w3.org/2000/01/rdf-schema#](http://www.w3.org/2000/01/rdf-schema)>  
 - purl: <http://purl.org/dc/terms/>  
 
-### **Fields and properties**  
+### **Fields and properties objects**  
 |Structure|Field *(in Dutch)*|Meaning *(in Dutch)*|Occurences [^1]|OSLO *(in Dutch)* [^2]|SPARQL properties|  
 |---------|----------|-----------|------|-------|-------------|     
 ||Instellingsnaam|https://www.projectcest.be/wiki/Publicatie:Invulboek_objecten/Veld/Naam_bewaarinstelling||MaterieelDing.beheerder|cidoc:P50_has_current_keeper|
@@ -155,6 +155,10 @@ https://stad.gent/id/mensgemaaktobject/{PUBLISHING_INSTITUTION}/{PRIREF}/{TIMEST
 
 [^1]: Custom query needed to get all different occurrences per record  
 [^2]: Linked Data Event Streams use the OSLO standard; translation to CIDOC properties can be done via context  
+
+### **Fields and properties thesaurus**  
+
+### **Fields and properties personen**  
 
 ### **Retrieve properties**  
 
