@@ -271,7 +271,7 @@ WHERE {
 } 
 ```  
 
-5. Filter (e.g. filter by 'Gent' in title)  
+5. Filter - example 1: filter by 'Gent' in title   
 
 ```  
 PREFIX cidoc: <http://www.cidoc-crm.org/cidoc-crm/>
@@ -282,6 +282,33 @@ WHERE {
   ?start cidoc:P102_has_title ?title.
   FILTER (regex(?title, "Gent", "i"))
 } 
+```  
+6. Filter - example 2: eliminate 'onbekende vervaardiger'  
+
+```  
+PREFIX cidoc: <http://www.cidoc-crm.org/cidoc-crm/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX la: <https://linked.art/ns/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT DISTINCT ?instelling ?title ?label 
+FROM <http://stad.gent/ldes/industriemuseum> 
+FROM <http://stad.gent/ldes/dmg> 
+FROM <http://stad.gent/ldes/archief> 
+FROM <http://stad.gent/ldes/hva> 
+FROM <http://stad.gent/ldes/stam>
+WHERE {
+  ?object cidoc:P50_has_current_keeper ?instelling .
+  ?object cidoc:P102_has_title ?title .
+  ?object cidoc:P41i_was_classified_by ?identifier .
+  ?identifier cidoc:P42_assigned ?objectnaam .
+  ?objectnaam skos:prefLabel ?ojn .
+  ?object cidoc:P108i_was_produced_by ?vervaardiging .
+  ?vervaardiging cidoc:P14_carried_out_by ?maker .
+  ?maker la:equivalent ?vervaardiger .
+  filter (?vervaardiger != <https://stad.gent/id/agent/550020738>)
+  ?vervaardiger rdfs:label ?label .
+} LIMIT 100
 ```  
 
 ### LDES specifications *linken naar LDES doc*
