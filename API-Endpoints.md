@@ -172,19 +172,16 @@ else:
 E.g.:  
 ```
 def image(request):
-    x = random.randint(0, len(iiifmanifesten))
-    manifest = iiifmanifesten[x]
+    iiif_manifest = "https://api.collectie.gent/iiif/presentation/v2/manifest/#cogentid#"
 
     try:
         response = urlopen(manifest)
     except ValueError:
-        return image(request)
+        print('no image found')
     except HTTPError:
-        return image(request)
+        print('no image found')
     else:
-        print(response)
         data_json = json.loads(response.read())
-        print(data_json)
-        iiif_manifest = data_json["sequences"][0]['canvases'][0]["images"][0]["resource"]["@id"]
-        print(iiif_manifest) 
+        image_uri = data_json["sequences"][0]['canvases'][0]["images"][0]["resource"]["@id"]
+        print(image_uri) 
 ```  
