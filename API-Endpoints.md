@@ -167,5 +167,24 @@ except:
     # code that handle exceptions
 else:
     # code that executes when no exception occurs  
+```  
+
+E.g.:  
 ```
- 
+def image(request):
+    x = random.randint(0, len(iiifmanifesten))
+    manifest = iiifmanifesten[x]
+
+    try:
+        response = urlopen(manifest)
+    except ValueError:
+        return image(request)
+    except HTTPError:
+        return image(request)
+    else:
+        print(response)
+        data_json = json.loads(response.read())
+        print(data_json)
+        iiif_manifest = data_json["sequences"][0]['canvases'][0]["images"][0]["resource"]["@id"]
+        print(iiif_manifest) 
+```  
