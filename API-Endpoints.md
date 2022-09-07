@@ -160,4 +160,12 @@ link: https://apidg.gent.be/opendata/adlib2eventstream/v1/adlib/personen
 # storage API 
 # image API  
 Not all assets published in the event streams have images or images that are publicly available. You can check if there is a IIIF manifest by using the following code:  
+```
+try:
+    # code that may cause errors
+except:
+    # code that handle exceptions
+else:
+    # code that executes when no exception occurs  
+```
  
